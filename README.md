@@ -18,23 +18,7 @@
   </a>
 </p>
 
-<br>
-
-<img src="./assets/banner.png" alt="Banner Project" width="100%">
-
 </div>
-
----
-
-## Overview
-
-Website ini dibuat untuk tugas Personal Homepage menggunakan HTML dasar.
-
-Halaman yang ada:
-- Home
-- Gallery
-- Blog
-- Contact
 
 ---
 
@@ -50,31 +34,21 @@ Halaman yang ada:
   <img src="./assets/preview-4.png" alt="Preview 4" width="49%">
 </p>
 
-<p align="center">
-  <img src="./assets/preview-5.png" alt="Preview 5" width="49%">
-  <img src="./assets/preview-6.png" alt="Preview 6" width="49%">
-</p>
+---
+
+## Tentang Project
+
+Website ini dibuat untuk tugas Personal Homepage menggunakan HTML dasar.
+
+Halaman yang ada:
+- Home
+- Gallery
+- Blog
+- Contact
 
 ---
 
-## Gallery Shots
-
-<table>
-  <tr>
-    <td><img src="./assets/shot-1.png" alt="Shot 1" width="100%"></td>
-    <td><img src="./assets/shot-2.png" alt="Shot 2" width="100%"></td>
-    <td><img src="./assets/shot-3.png" alt="Shot 3" width="100%"></td>
-  </tr>
-  <tr>
-    <td><img src="./assets/shot-4.png" alt="Shot 4" width="100%"></td>
-    <td><img src="./assets/shot-5.png" alt="Shot 5" width="100%"></td>
-    <td><img src="./assets/shot-6.png" alt="Shot 6" width="100%"></td>
-  </tr>
-</table>
-
----
-
-## Student
+## Informasi Mahasiswa
 
 <table>
   <tr>
@@ -101,7 +75,31 @@ Halaman yang ada:
 
 ---
 
-## Stack
+## Struktur File
+
+```bash
+Tugas 1 HTML/
+├── index.html
+├── blog.html
+├── gallery.html
+├── contact.html
+├── README.md
+├── assets/
+│   ├── preview-1.png
+│   ├── preview-2.png
+│   ├── preview-3.png
+│   └── preview-4.png
+└── images/
+    ├── foto1.jpeg
+    ├── foto2.jpeg
+    ├── foto3.jpeg
+    ├── foto4.jpeg
+    └── profile.jpeg
+```
+
+---
+
+## Teknologi
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -109,42 +107,33 @@ Halaman yang ada:
 
 ---
 
-## Project Structure
-
-```bash
-TUGAS-Project.01-HTML-Dava-Ulus/
-├── index.html
-├── README.md
-└── assets/
-    ├── banner.png
-    ├── preview-1.png
-    ├── preview-2.png
-    ├── preview-3.png
-    ├── preview-4.png
-    ├── preview-5.png
-    ├── preview-6.png
-    ├── shot-1.png
-    ├── shot-2.png
-    ├── shot-3.png
-    ├── shot-4.png
-    ├── shot-5.png
-    └── shot-6.png
-```
-
----
-
-## Links
+## Link
 
 - **Repository**: [TUGAS-Project.01-HTML-Dava-Ulus](https://github.com/dapzx2/TUGAS-Project.01-HTML-Dava-Ulus)
 - **Live Website**: [dapzx2.github.io/TUGAS-Project.01-HTML-Dava-Ulus](https://dapzx2.github.io/TUGAS-Project.01-HTML-Dava-Ulus/)
-- **GitHub Profile**: [github.com/dapzx2](https://github.com/dapzx2)
+- **GitHub**: [github.com/dapzx2](https://github.com/dapzx2)
 
 ---
 
+## Gallery Files
+
+<p align="center">
+  <img src="./images/foto1.jpeg" alt="Foto 1" width="24%">
+  <img src="./images/foto2.jpeg" alt="Foto 2" width="24%">
+  <img src="./images/foto3.jpeg" alt="Foto 3" width="24%">
+  <img src="./images/foto4.jpeg" alt="Foto 4" width="24%">
+</p>
+
+---
+
+## Author
+
 <div align="center">
-
-**DAVA OKTAVITO JOSUA L. ULUS**  
-**220211060323**  
-<a href="https://github.com/dapzx2">GitHub Profile</a>
-
+  <img src="./images/profile.jpeg" alt="Profile Photo" width="140">
+  <br><br>
+  <b>DAVA OKTAVITO JOSUA L. ULUS</b>
+  <br>
+  220211060323
+  <br>
+  <a href="https://github.com/dapzx2">github.com/dapzx2</a>
 </div>
