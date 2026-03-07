@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://github.com/dapzx2">
+  <img src="https://avatars.githubusercontent.com/u/165020373?v=4" alt="dapzx2 avatar" width="120">
+</a>
+
 # [TUGAS] Project.01-HTML
 
 ### Personal Homepage
@@ -18,6 +22,13 @@
   </a>
 </p>
 
+<p>
+  <img src="https://img.shields.io/github/repo-size/dapzx2/TUGAS-Project.01-HTML-Dava-Ulus?style=flat-square" alt="Repo Size">
+  <img src="https://img.shields.io/github/last-commit/dapzx2/TUGAS-Project.01-HTML-Dava-Ulus?style=flat-square" alt="Last Commit">
+  <img src="https://img.shields.io/github/languages/top/dapzx2/TUGAS-Project.01-HTML-Dava-Ulus?style=flat-square" alt="Top Language">
+  <img src="https://img.shields.io/badge/HTML5-Only-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 Only">
+</p>
+
 </div>
 
 ---
@@ -25,30 +36,77 @@
 ## Preview
 
 <p align="center">
-  <img src="./assets/preview-1.png" alt="Preview 1" width="49%">
-  <img src="./assets/preview-2.png" alt="Preview 2" width="49%">
+  <img src="./assets/preview-1.png" alt="Preview 1" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/preview-3.png" alt="Preview 3" width="49%">
-  <img src="./assets/preview-4.png" alt="Preview 4" width="49%">
+  <img src="./assets/preview-2.png" alt="Preview 2" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/preview-3.png" alt="Preview 3" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/preview-4.png" alt="Preview 4" width="100%">
 </p>
 
 ---
 
-## Tentang Project
+## Project
 
-Website ini dibuat untuk tugas Personal Homepage menggunakan HTML dasar.
-
-Halaman yang ada:
-- Home
-- Gallery
-- Blog
-- Contact
+<table>
+  <tr>
+    <td><b>Nama Project</b></td>
+    <td>[TUGAS] Project.01-HTML</td>
+  </tr>
+  <tr>
+    <td><b>Jenis</b></td>
+    <td>Personal Homepage</td>
+  </tr>
+  <tr>
+    <td><b>Mata Kuliah</b></td>
+    <td>Pemrograman Web</td>
+  </tr>
+  <tr>
+    <td><b>Teknologi</b></td>
+    <td>HTML5</td>
+  </tr>
+</table>
 
 ---
 
-## Informasi Mahasiswa
+## Halaman
+
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Home</b></td>
+    <td align="center" width="25%"><b>Gallery</b></td>
+    <td align="center" width="25%"><b>Blog</b></td>
+    <td align="center" width="25%"><b>Contact</b></td>
+  </tr>
+  <tr>
+    <td align="center">Profil singkat</td>
+    <td align="center">Kumpulan foto</td>
+    <td align="center">Tulisan singkat</td>
+    <td align="center">Form dan info kontak</td>
+  </tr>
+</table>
+
+---
+
+## Gallery Shots
+
+<p align="center">
+  <img src="./images/foto1.jpeg" alt="Foto 1" width="24%">
+  <img src="./images/foto2.jpeg" alt="Foto 2" width="24%">
+  <img src="./images/foto3.jpeg" alt="Foto 3" width="24%">
+  <img src="./images/foto4.jpeg" alt="Foto 4" width="24%">
+</p>
+
+---
+
+## Student Info
 
 <table>
   <tr>
@@ -75,7 +133,7 @@ Halaman yang ada:
 
 ---
 
-## Struktur File
+## File Structure
 
 ```bash
 Tugas 1 HTML/
@@ -99,29 +157,12 @@ Tugas 1 HTML/
 
 ---
 
-## Teknologi
+## Links
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-</p>
-
----
-
-## Link
-
-- **Repository**: [TUGAS-Project.01-HTML-Dava-Ulus](https://github.com/dapzx2/TUGAS-Project.01-HTML-Dava-Ulus)
-- **Live Website**: [dapzx2.github.io/TUGAS-Project.01-HTML-Dava-Ulus](https://dapzx2.github.io/TUGAS-Project.01-HTML-Dava-Ulus/)
-- **GitHub**: [github.com/dapzx2](https://github.com/dapzx2)
-
----
-
-## Gallery Files
-
-<p align="center">
-  <img src="./images/foto1.jpeg" alt="Foto 1" width="24%">
-  <img src="./images/foto2.jpeg" alt="Foto 2" width="24%">
-  <img src="./images/foto3.jpeg" alt="Foto 3" width="24%">
-  <img src="./images/foto4.jpeg" alt="Foto 4" width="24%">
+  <a href="https://github.com/dapzx2/TUGAS-Project.01-HTML-Dava-Ulus">Repository</a><br>
+  <a href="https://dapzx2.github.io/TUGAS-Project.01-HTML-Dava-Ulus/">Live Website</a><br>
+  <a href="https://github.com/dapzx2">GitHub Profile</a>
 </p>
 
 ---
@@ -129,11 +170,20 @@ Tugas 1 HTML/
 ## Author
 
 <div align="center">
-  <img src="./images/profile.jpeg" alt="Profile Photo" width="140">
-  <br><br>
-  <b>DAVA OKTAVITO JOSUA L. ULUS</b>
-  <br>
-  220211060323
-  <br>
-  <a href="https://github.com/dapzx2">github.com/dapzx2</a>
+
+<a href="https://github.com/dapzx2">
+  <img src="https://avatars.githubusercontent.com/u/165020373?v=4" alt="dapzx2 avatar" width="160">
+</a>
+
+<br><br>
+
+**DAVA OKTAVITO JOSUA L. ULUS**  
+220211060323  
+Teknik Informatika  
+Universitas Sam Ratulangi  
+
+<br>
+
+<a href="https://github.com/dapzx2">github.com/dapzx2</a>
+
 </div>
