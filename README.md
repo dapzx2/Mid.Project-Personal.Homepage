@@ -34,30 +34,11 @@
 
 ---
 
-## Preview website
+## Tentang project
 
-<p align="center">
-  <img src="./assets/preview-1.png" alt="Preview 1" width="100%">
-</p>
+Repository ini dibuat untuk memenuhi tugas 1 mata kuliah Pemrograman Web dengan topik **personal homepage**.
 
-<p align="center">
-  <img src="./assets/preview-2.png" alt="Preview 2" width="100%">
-</p>
-
-<p align="center">
-  <img src="./assets/preview-3.png" alt="Preview 3" width="100%">
-</p>
-
-<p align="center">
-  <img src="./assets/preview-4.png" alt="Preview 4" width="100%">
-</p>
-
----
-
-## Gambaran singkat
-
-Project ini dibuat untuk tugas 1 Pemrograman Web dengan tema personal homepage.  
-Website ini dibuat pakai HTML dasar dan terdiri dari empat halaman utama:
+Website ini dibuat menggunakan **HTML dasar** dan terdiri dari empat halaman utama:
 
 - Home
 - Gallery
@@ -66,7 +47,56 @@ Website ini dibuat pakai HTML dasar dan terdiri dari empat halaman utama:
 
 ---
 
-## Foto yang dipakai
+## Preview website
+
+### Home
+<p align="center">
+  <img src="./assets/preview-1.png" alt="Preview halaman Home" width="100%">
+</p>
+
+---
+
+### Gallery
+<p align="center">
+  <img src="./assets/preview-2.png" alt="Preview halaman Gallery" width="100%">
+</p>
+
+---
+
+### Blog
+<p align="center">
+  <img src="./assets/preview-3.png" alt="Preview halaman Blog" width="100%">
+</p>
+
+---
+
+### Contact
+<p align="center">
+  <img src="./assets/preview-4.png" alt="Preview halaman Contact" width="100%">
+</p>
+
+---
+
+## Isi website
+
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Home</b></td>
+    <td align="center" width="25%"><b>Gallery</b></td>
+    <td align="center" width="25%"><b>Blog</b></td>
+    <td align="center" width="25%"><b>Contact</b></td>
+  </tr>
+  <tr>
+    <td align="center">Foto profil, perkenalan, dan data diri</td>
+    <td align="center">Teks singkat dan empat foto</td>
+    <td align="center">Tiga artikel singkat</td>
+    <td align="center">Form, info kontak, dan sosial media</td>
+  </tr>
+</table>
+
+---
+
+## Foto yang dipakai di gallery
 
 <p align="center">
   <img src="./images/foto1.jpeg" alt="Foto 1" width="24%">
@@ -95,10 +125,6 @@ Website ini dibuat pakai HTML dasar dan terdiri dari empat halaman utama:
   <tr>
     <td><b>Teknologi</b></td>
     <td>HTML5</td>
-  </tr>
-  <tr>
-    <td><b>Halaman</b></td>
-    <td>Home, Gallery, Blog, Contact</td>
   </tr>
   <tr>
     <td><b>Status</b></td>
@@ -140,8 +166,8 @@ Website ini dibuat pakai HTML dasar dan terdiri dari empat halaman utama:
           <td>Universitas Sam Ratulangi</td>
         </tr>
         <tr>
-          <td><b>Fokus</b></td>
-          <td>Web Development, Machine Learning, dan Game Development</td>
+          <td><b>Minat</b></td>
+          <td>Machine Learning, Game Development, dan Web Development</td>
         </tr>
       </table>
     </td>
@@ -150,30 +176,11 @@ Website ini dibuat pakai HTML dasar dan terdiri dari empat halaman utama:
 
 ---
 
-## Struktur halaman
-
-<table>
-  <tr>
-    <td align="center" width="25%"><b>Home</b></td>
-    <td align="center" width="25%"><b>Gallery</b></td>
-    <td align="center" width="25%"><b>Blog</b></td>
-    <td align="center" width="25%"><b>Contact</b></td>
-  </tr>
-  <tr>
-    <td align="center">Profil singkat</td>
-    <td align="center">Kumpulan foto</td>
-    <td align="center">Tiga artikel</td>
-    <td align="center">Form dan info kontak</td>
-  </tr>
-</table>
-
----
-
-## Navigation map
+## Struktur navigasi
 
 ```mermaid
 %%{init: {'theme':'neutral','themeVariables':{
-  'fontFamily':'Trebuchet MS, Arial, sans-serif',
+  'fontFamily':'Arial, sans-serif',
   'primaryColor':'#f8fafc',
   'primaryTextColor':'#111827',
   'primaryBorderColor':'#2563eb',
@@ -182,77 +189,102 @@ Website ini dibuat pakai HTML dasar dan terdiri dari empat halaman utama:
   'tertiaryColor':'#f8fafc'
 }}}%%
 flowchart TD
-    A[Project.01-HTML] --> B[Home]
+    A[Personal Homepage] --> B[Home]
     A --> C[Gallery]
     A --> D[Blog]
     A --> E[Contact]
 
     B --> B1[Foto profil]
-    B --> B2[Data mahasiswa]
-    B --> B3[Fokus]
+    B --> B2[Halo! Saya Dava Ulus]
+    B --> B3[Ketertarikan utama]
+    B --> B4[Minat tambahan]
+    B --> B5[Tabel data diri]
 
-    C --> C1[Foto 1]
-    C --> C2[Foto 2]
-    C --> C3[Foto 3]
-    C --> C4[Foto 4]
+    C --> C1[Bukankah ini.....]
+    C --> C2[Foto 1]
+    C --> C3[Foto 2]
+    C --> C4[Foto 3]
+    C --> C5[Foto 4]
 
-    D --> D1[Artikel 1]
-    D --> D2[Artikel 2]
-    D --> D3[Artikel 3]
+    D --> D1[Kehidupan Sebagai Mahasiswa Teknik Informatika UNSRAT]
+    D --> D2[Mengapa Web Development dan Machine Learning Menarik]
+    D --> D3[Daya Tarik Game Development dan Pentingnya Cybersecurity]
 
-    E --> E1[Form kontak]
-    E --> E2[Email]
-    E --> E3[GitHub]
-
-    classDef main fill:#dbeafe,stroke:#2563eb,color:#111827,stroke-width:2px;
-    classDef home fill:#ede9fe,stroke:#7c3aed,color:#111827,stroke-width:2px;
-    classDef gallery fill:#fce7f3,stroke:#db2777,color:#111827,stroke-width:2px;
-    classDef blog fill:#e0f2fe,stroke:#0284c7,color:#111827,stroke-width:2px;
-    classDef contact fill:#dcfce7,stroke:#16a34a,color:#111827,stroke-width:2px;
-    classDef child fill:#f8fafc,stroke:#64748b,color:#111827,stroke-width:1.5px;
-
-    class A main;
-    class B home;
-    class C gallery;
-    class D blog;
-    class E contact;
-    class B1,B2,B3,C1,C2,C3,C4,D1,D2,D3,E1,E2,E3 child;
+    E --> E1[Formulir kontak]
+    E --> E2[Informasi kontak]
+    E --> E3[Sosial media dan jaringan profesional]
 ```
 
 ---
 
-## Page breakdown
+## Gambaran isi halaman
 
 ```mermaid
 %%{init: {'theme':'neutral','themeVariables':{
-  'fontFamily':'Trebuchet MS, Arial, sans-serif',
-  'primaryColor':'#f8fafc',
+  'fontFamily':'Arial, sans-serif',
+  'primaryColor':'#ffffff',
   'primaryTextColor':'#111827',
   'primaryBorderColor':'#334155',
   'lineColor':'#64748b',
-  'secondaryColor':'#f1f5f9',
-  'tertiaryColor':'#f8fafc'
+  'secondaryColor':'#f8fafc',
+  'tertiaryColor':'#ffffff'
 }}}%%
 mindmap
-  root((Project.01-HTML))
+  root((Personal Homepage))
     Home
-      Profil
-      NIM
-      Fokus
+      Foto profil
+      Halo! Saya Dava Ulus
+      Mahasiswa Teknik Informatika UNSRAT
+      Machine Learning
+      Game Development
+      Web Development
+      Cybersecurity
+      Digital Marketing
+      Software Engineering
+      Tabel data diri
     Gallery
+      Bukankah ini.....
       Foto 1
       Foto 2
       Foto 3
       Foto 4
     Blog
-      Artikel 1
-      Artikel 2
-      Artikel 3
+      Kehidupan Sebagai Mahasiswa Teknik Informatika UNSRAT
+      Mengapa Web Development dan Machine Learning Menarik
+      Daya Tarik Game Development dan Pentingnya Cybersecurity
     Contact
-      Form
+      Formulir kontak
+      Nama
+      Email
+      Pesan
+      Informasi kontak
+      NIM
+      Minat
       Email
       GitHub
+      LinkedIn
+      Instagram
+      Facebook
 ```
+
+---
+
+## Ringkasan isi per halaman
+
+### Home
+Halaman ini berisi foto profil, perkenalan singkat, ketertarikan utama, minat tambahan, dan tabel data diri.
+
+### Gallery
+Halaman ini berisi teks singkat **"bukankah ini....."** dan empat gambar yang ditampilkan dalam bentuk galeri.
+
+### Blog
+Halaman ini berisi tiga artikel:
+1. Kehidupan Sebagai Mahasiswa Teknik Informatika UNSRAT  
+2. Mengapa Web Development dan Machine Learning Menarik  
+3. Daya Tarik Game Development dan Pentingnya Cybersecurity  
+
+### Contact
+Halaman ini berisi formulir kontak, informasi diri, dan beberapa akun sosial media serta jaringan profesional.
 
 ---
 
@@ -295,7 +327,7 @@ Tugas 1 HTML/
 
 ## Penutup
 
-README ini dibuat untuk melengkapi repository tugas personal homepage dan menampilkan gambaran isi project secara singkat.
+README ini dibuat untuk melengkapi repository tugas personal homepage dan menampilkan isi project sesuai tampilan website yang ada.
 
 <div align="center">
 
@@ -304,7 +336,7 @@ README ini dibuat untuk melengkapi repository tugas personal homepage dan menamp
 **DAVA OKTAVITO JOSUA L. ULUS**  
 220211060323  
 Teknik Informatika  
-Universitas Sam Ratulangi  
+Universitas Sam Ratulangi
 
 <br>
 
