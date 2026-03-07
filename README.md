@@ -65,7 +65,10 @@ Website ini dibuat menggunakan **HTML dasar** dan terdiri dari empat halaman uta
 <p>
   <img src="https://img.shields.io/badge/HALAMAN-4-0f766e?style=flat-square" alt="4 halaman">
   <img src="https://img.shields.io/badge/NAVIGASI-LINK%20ANTAR%20HALAMAN-1d4ed8?style=flat-square" alt="Navigasi">
-  <img src="https://img.shields.io/badge/KONTEN-PROFIL%20GALERI%20BLOG%20KONTAK-6d28d9?style=flat-square" alt="Konten">
+  <img src="https://img.shields.io/badge/PROFIL-2563eb?style=flat-square" alt="Profil">
+  <img src="https://img.shields.io/badge/GALERI-db2777?style=flat-square" alt="Galeri">
+  <img src="https://img.shields.io/badge/BLOG-0284c7?style=flat-square" alt="Blog">
+  <img src="https://img.shields.io/badge/KONTAK-16a34a?style=flat-square" alt="Kontak">
 </p>
 
 ---
