@@ -8,7 +8,7 @@
 
 ### Personal Homepage
 
-<p>Tugas 1 Pemrograman Web</p>
+<p>Tugas 1 HTML Pemrograman Web</p>
 
 <p>
   <a href="https://github.com/dapzx2/TUGAS-Project.01-HTML-Dava-Ulus">
@@ -36,7 +36,7 @@
 
 ## Tentang project
 
-Repository ini dibuat untuk memenuhi tugas 1 mata kuliah Pemrograman Web dengan topik **personal homepage**.
+Repository ini dibuat untuk memenuhi tugas 1 HTML mata kuliah Pemrograman Web dengan topik **personal homepage**.
 
 Website ini dibuat menggunakan **HTML dasar** dan terdiri dari empat halaman utama:
 
